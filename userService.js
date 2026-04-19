@@ -31,8 +31,5 @@ function calculateTax(amount) {
   return amount * 0.18;
 }
 
-function calculateGST(amount) {
-  return amount * 0.18;
-}
 
 module.exports = { getUser, processOrder, calculateTax, calculateGST };
