@@ -1,0 +1,23 @@
+runtime: java
+env: flex
+
+service: url-shortening
+
+## Define the command to start your application.
+## Ensure that the JAR file path is correct.
+#entrypoint: "java -jar target/urlShortening-0.0.1-SNAPSHOT.jar"
+
+manual_scaling:
+  instances: 1
+
+
+handlers:
+  - url: /.*
+    script: this field is required, but ignored
+
+env_variables:
+  SPRING_PROFILES_ACTIVE: prod
+  # Optionally, you can override your production datasource settings here:
+  # SPRING_DATASOURCE_URL: "jdbc:postgresql://urlshortening-urlshortening-1.i.aivencloud.com:24742/defaultdb?sslmode=require"
+  # SPRING_DATASOURCE_USERNAME: "avnadmin"
+  # SPRING_DATASOURCE_PASSWORD: "AVNS_5UBmbAJV23hmFjJ4QPF"
